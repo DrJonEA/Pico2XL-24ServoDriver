@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Koppar_Boards") (type "KiCad") (uri "${KIPRJMOD}/libs/Koppar_Boards.kicad_sym") (options "") (descr "Third-party library this design uses"))
+)

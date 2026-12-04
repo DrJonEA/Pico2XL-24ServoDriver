@@ -1,0 +1,5354 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-24T07:34:37",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "circuit.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '10:GP10' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "7bdd6c56-436c-456d-a5ff-d704ccf2be64"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '11:GP11' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 66.78
+                    },
+                    "uuid": "e80e9948-d4bc-4987-a566-c2a768199d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '12:GP12' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 31.22
+                    },
+                    "uuid": "4f5c1289-2bd9-42b5-9b43-7308c7c15ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '13:GP13' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 33.76
+                    },
+                    "uuid": "cef0072b-c7a1-404e-be17-e7c6d1456b96"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '14:GP14' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 36.3
+                    },
+                    "uuid": "2dd21814-2644-4dcc-b36b-45df1c87e98f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '15:GP15' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 41.38
+                    },
+                    "uuid": "833f9c7f-0b39-41bc-a602-f1b16a6598b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '16:GP32' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 43.92
+                    },
+                    "uuid": "374d1877-5df1-4007-bf05-cf2b392bc70e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '17:GP33' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 46.46
+                    },
+                    "uuid": "b1c5cef2-fa07-4905-8e5b-387418034c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '18:GP34' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 51.54
+                    },
+                    "uuid": "83a013ae-9a88-429a-b25a-32ab99719232"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '19:GP35' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 54.08
+                    },
+                    "uuid": "bd769aa3-7740-40b9-bc29-c4824279e18f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '20:GP36' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 56.62
+                    },
+                    "uuid": "f3020a0a-6fed-4051-bc3d-c123c242e7b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '21:GP37' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 61.7
+                    },
+                    "uuid": "9b9bd93c-bfc3-4edf-b46d-14049181ab55"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '22:GP38' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "f8cc38ff-54fe-4c25-853b-56f1a94187e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Polygon on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "57e99ca1-27ee-4bd4-a109-cd77d4515b8e"
+                },
+                {
+                    "description": "PCB text '23:GP39' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 66.78
+                    },
+                    "uuid": "d43055e3-fd11-4792-97d5-28b88f704973"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO11",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 66.78
+                    },
+                    "uuid": "034e48d3-9d9f-437b-9abe-c4fabe672662"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C_5V",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 26.0
+                    },
+                    "uuid": "04eb0bf4-9b7c-4796-ab9f-2c1bf711af68"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 88.0
+                    },
+                    "uuid": "07a29073-5fe2-4da4-9748-ee3a84d30aa9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 14.5,
+                        "y": 41.38
+                    },
+                    "uuid": "08b957ce-8c63-41a1-acd9-15cfe7c3b98f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_I2C1",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 88.5
+                    },
+                    "uuid": "098cca39-ff2f-49f7-8987-758f68574638"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint D_CROWBAR_L",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 21.0
+                    },
+                    "uuid": "0c90c8e7-b235-4bc6-9b52-32e7f3adfd2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO22",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "10ed3406-7abc-42cf-b4e1-2eb46796e019"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO19",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 54.08
+                    },
+                    "uuid": "11959787-67c6-47f1-9229-e02579a65d23"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN_SERVO1",
+                    "pos": {
+                        "x": 23.6,
+                        "y": 22.0
+                    },
+                    "uuid": "1501a627-a543-4a51-99e8-62dc523b652b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Footprint J_PWR_L",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 5.8
+                    },
+                    "uuid": "171ce50d-a266-4764-aafb-b96679179a9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 33.5
+                    },
+                    "uuid": "181a5801-4345-4dd8-a137-ad82e50f05bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO18",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 51.54
+                    },
+                    "uuid": "18e260a2-d3d4-4a19-9bce-c787fbadedad"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_LED_L",
+                    "pos": {
+                        "x": 12.5,
+                        "y": 71.5
+                    },
+                    "uuid": "1a7404bc-2727-4c6d-b7df-f74a3fc5d07e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO4",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 43.92
+                    },
+                    "uuid": "2266fd3e-a2e5-47ad-8e4c-89281edb1bdd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D_5V_EXT",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 22.0
+                    },
+                    "uuid": "23cad5ea-ed8f-4e4f-91ef-b59e374cf855"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN_PD1",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 22.0
+                    },
+                    "uuid": "272cd4bd-f82f-4b2e-9c03-f45660e59be0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint LED_PWR_L",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 75.5
+                    },
+                    "uuid": "2845c56a-4395-4017-abfa-90bbc3b852cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO23",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 66.78
+                    },
+                    "uuid": "2899c20c-ab66-4de0-9637-e25f9916b927"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_PU2",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 86.0
+                    },
+                    "uuid": "2a7342dc-32a1-496e-bcba-a7d0dd61edc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 33.6,
+                        "y": 54.0
+                    },
+                    "uuid": "2b941ee9-287c-445d-b4df-b6911d453a16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO15",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 41.38
+                    },
+                    "uuid": "2c60ab8b-0ac6-4661-b186-efac63d4cf20"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_UART0",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 88.5
+                    },
+                    "uuid": "30fb03ea-0d57-4618-8059-25c198ca4ddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint LED_PWR_R",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 75.5
+                    },
+                    "uuid": "3e26e854-cc59-4225-9760-1da2fc187506"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO1",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 33.76
+                    },
+                    "uuid": "4414283c-fe09-4765-b31d-12c07a16d753"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO17",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 46.46
+                    },
+                    "uuid": "45b13fe1-3bf4-453b-91d2-12583b925a8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C_BULK_R",
+                    "pos": {
+                        "x": 97.2,
+                        "y": 46.5
+                    },
+                    "uuid": "48680f72-120e-4961-9100-f3d88f2c9924"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO2",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 36.3
+                    },
+                    "uuid": "510fb057-e5a3-4d18-bcaf-e2854aa64a6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO10",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "514a4c6a-b904-4c0a-b695-568ae020f95e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN_SERVO2",
+                    "pos": {
+                        "x": 23.6,
+                        "y": 54.0
+                    },
+                    "uuid": "516aa8f8-ba1c-423f-8927-6f5834e5991a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Fuse'",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 16.5,
+                        "y": 15.5
+                    },
+                    "uuid": "52483811-df5d-4be3-9e06-c467d17fb105"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D_5V_VBUS",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 26.0
+                    },
+                    "uuid": "57fd3686-8175-4ad7-bb84-957e4d852280"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_LED_R",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 71.5
+                    },
+                    "uuid": "59bf95ec-33d9-4cbc-b2d2-13299f26ffff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LED_THT'",
+            "items": [
+                {
+                    "description": "Footprint LED_PWR_5V",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 9.0
+                    },
+                    "uuid": "59ddc17a-adfd-4431-9cde-5acaa5f187c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO5",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 46.46
+                    },
+                    "uuid": "5b28faf0-d9c2-4315-a21f-b21bef2fba01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 88.0
+                    },
+                    "uuid": "62cb5005-697f-4a3a-a7f3-51093cd893d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO7",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 54.08
+                    },
+                    "uuid": "6650e43f-5894-4618-bb3a-9d3dc1acf76d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO14",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 36.3
+                    },
+                    "uuid": "6699fd0e-16e4-45ed-a2a5-830d1849509e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_PU3",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 82.5
+                    },
+                    "uuid": "69c30131-6dbe-4e01-af81-52b0e9faff92"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 50.0
+                    },
+                    "uuid": "6ac67656-5463-47c4-ac7e-8c9c77a2be0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_LED_5V",
+                    "pos": {
+                        "x": 81.5,
+                        "y": 14.0
+                    },
+                    "uuid": "715b4ce4-fafa-4a3e-9134-974c8147d7a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_I2C1_PU",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 83.5
+                    },
+                    "uuid": "739ba03d-db7b-4d19-8f65-fabdc7d7e9ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO13",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 33.76
+                    },
+                    "uuid": "790053b3-b754-43ca-bf80-f6d4f48ffc6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_UART1_SEL",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 83.5
+                    },
+                    "uuid": "7a0386d6-938e-4658-812e-73776c67877e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_UART0_SEL",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 83.5
+                    },
+                    "uuid": "7ebe4c92-6d1d-4c38-923e-a4f2efa41f12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_PU1",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 82.5
+                    },
+                    "uuid": "813fecbf-ec56-4981-baf1-6d38b6cfb511"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Footprint J_PWR_5V",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 5.8
+                    },
+                    "uuid": "83acbdc1-8c70-40da-a379-6e251e5ffff4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 4.0
+                    },
+                    "uuid": "85175b70-bb4b-4498-90de-ef2d5d905f79"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO6",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 51.54
+                    },
+                    "uuid": "8c9e4beb-8877-40a7-a732-6fafdebed505"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN_PD2",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 54.0
+                    },
+                    "uuid": "9225832d-6cb6-4122-97d7-42734aae4c03"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Footprint J_PWR_R",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 5.8
+                    },
+                    "uuid": "98668d85-696a-4c2f-a0d4-3098b7734021"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO3",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 41.38
+                    },
+                    "uuid": "9a0a816b-52f0-4d34-99ee-c1f5d5c744f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO20",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 56.62
+                    },
+                    "uuid": "9a646e03-f1bf-4d3f-8219-71ce0cbf9186"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 14.5,
+                        "y": 36.3
+                    },
+                    "uuid": "9de1cb58-1df1-475c-b4df-2a9d4ee073c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 33.6,
+                        "y": 22.0
+                    },
+                    "uuid": "a01e60a4-b3aa-434b-9f6d-7ca5e8c4e481"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_OE",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 30.0
+                    },
+                    "uuid": "a3363bc6-f8cc-456c-8911-0f4f5806f6c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C_BULK_L",
+                    "pos": {
+                        "x": 16.8,
+                        "y": 46.5
+                    },
+                    "uuid": "ab8b1a8a-518b-4511-9c8f-e6795966b138"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R_PU4",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 86.0
+                    },
+                    "uuid": "ad4f7ffb-4672-4bf9-a879-e98fb4510f4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO0",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 31.22
+                    },
+                    "uuid": "af487fb4-f5f6-42c0-8519-885be9adf964"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 99.5,
+                        "y": 41.38
+                    },
+                    "uuid": "af92ec2f-d163-436b-8d98-0904dcf94aee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_UART1",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 88.5
+                    },
+                    "uuid": "b65e46d3-684b-422a-b303-3564ceaf29da"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Fuse'",
+            "items": [
+                {
+                    "description": "Footprint F2",
+                    "pos": {
+                        "x": 100.9,
+                        "y": 15.5
+                    },
+                    "uuid": "b6b92cd5-6cf6-4e2a-97e4-93a7dcb627cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO12",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 31.22
+                    },
+                    "uuid": "b767a690-6511-40b1-b405-a46b8faeac32"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_I2C0",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 88.5
+                    },
+                    "uuid": "b94ee155-4802-450f-92b8-b61ebb555590"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint RN_SERVO3",
+                    "pos": {
+                        "x": 82.6,
+                        "y": 40.0
+                    },
+                    "uuid": "bb95df20-7501-47b3-b377-e6ce86ef6b1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 99.5,
+                        "y": 56.62
+                    },
+                    "uuid": "bd857e34-9e00-4810-b2c1-85d9f51a517e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO16",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 43.92
+                    },
+                    "uuid": "c3a613bb-7324-4e8b-a4d2-b0962daaad25"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 14.5,
+                        "y": 61.7
+                    },
+                    "uuid": "c52149f0-4e07-4114-8500-8636d5514797"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 99.5,
+                        "y": 36.3
+                    },
+                    "uuid": "c69a1c09-cd24-4b5b-8b90-8b4d3507568e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D_VSYS",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 18.0
+                    },
+                    "uuid": "cbacc7e3-1460-4b8d-aecc-3d4cba8271cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 18.0
+                    },
+                    "uuid": "cbc5970c-0e5f-4a79-91fe-9cb4812ebd79"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint RN_PD3",
+                    "pos": {
+                        "x": 69.8,
+                        "y": 59.0
+                    },
+                    "uuid": "ce22ab66-ef82-4293-90cf-dded3af4736c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint D_CROWBAR_R",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 21.0
+                    },
+                    "uuid": "d35280e1-c3b7-4f7d-ba4d-d34c2287c6ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO21",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 61.7
+                    },
+                    "uuid": "d54de403-6a9e-4da4-84d4-5aca16aa4098"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 99.5,
+                        "y": 61.7
+                    },
+                    "uuid": "d64bec97-0c61-4619-b6f4-3a6b6155927a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 14.5,
+                        "y": 56.62
+                    },
+                    "uuid": "d9b6e48a-8b08-4f96-8df9-7f0587ac91a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_I2C0_PU",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 83.5
+                    },
+                    "uuid": "deb3cf02-192c-4756-80ba-b50b39712a43"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Inductor_THT'",
+            "items": [
+                {
+                    "description": "Footprint L_FB1",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 14.0
+                    },
+                    "uuid": "e39f0da4-bdfc-4197-af55-4ddaddf5bf6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Koppar_Boards'",
+            "items": [
+                {
+                    "description": "Footprint U_MCU",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 39.0
+                    },
+                    "uuid": "e750c15d-e691-416b-8615-29ce320edf81"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO8",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 56.62
+                    },
+                    "uuid": "e95b6088-8087-4b29-b4ff-8c5196717456"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J_SERVO9",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 61.7
+                    },
+                    "uuid": "ee0e036a-2fde-4314-9ba0-0279cf43bedd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole'",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 4.0,
+                        "y": 4.0
+                    },
+                    "uuid": "f0274dc2-ff51-463c-a887-86ea9fc298dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 72.6,
+                        "y": 37.5
+                    },
+                    "uuid": "fd287abb-a42e-4ddc-822e-ccf0a59bd038"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '0:GP0' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 31.22
+                    },
+                    "uuid": "7c8b0f51-a5aa-40be-a67f-d21947666807"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '1:GP1' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 33.76
+                    },
+                    "uuid": "81d0ec48-a9ba-4d07-84e6-81dafd92ea7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '2:GP2' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 36.3
+                    },
+                    "uuid": "6c1c91eb-b95e-41f9-988e-743d1ad96b2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '3:GP3' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 41.38
+                    },
+                    "uuid": "86157d08-26b3-4c5e-9e3e-dc9640918e90"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '4:GP4' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 43.92
+                    },
+                    "uuid": "d204b88e-e386-4655-b1d8-9c7355ea896a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '5:GP5' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 46.46
+                    },
+                    "uuid": "d5b98175-f0ea-431a-a6af-76f923f470bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '6:GP6' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 51.54
+                    },
+                    "uuid": "e58ea41e-7e48-4bfc-95e3-5b798605851c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '7:GP7' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 54.08
+                    },
+                    "uuid": "2124669a-e528-4d6e-86b8-b25c832e98fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '8:GP8' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 56.62
+                    },
+                    "uuid": "5f8cf740-f3b8-4c8a-9dea-2609ec38d95f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '9:GP9' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 61.7
+                    },
+                    "uuid": "bc418a25-7920-4d30-9dc3-8aa17d5977d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '10:GP10' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "7bdd6c56-436c-456d-a5ff-d704ccf2be64"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '11:GP11' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 66.78
+                    },
+                    "uuid": "e80e9948-d4bc-4987-a566-c2a768199d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '12:GP12' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 31.22
+                    },
+                    "uuid": "4f5c1289-2bd9-42b5-9b43-7308c7c15ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '13:GP13' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 33.76
+                    },
+                    "uuid": "cef0072b-c7a1-404e-be17-e7c6d1456b96"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '14:GP14' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 36.3
+                    },
+                    "uuid": "2dd21814-2644-4dcc-b36b-45df1c87e98f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '15:GP15' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 41.38
+                    },
+                    "uuid": "833f9c7f-0b39-41bc-a602-f1b16a6598b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '16:GP32' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 43.92
+                    },
+                    "uuid": "374d1877-5df1-4007-bf05-cf2b392bc70e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '17:GP33' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 46.46
+                    },
+                    "uuid": "b1c5cef2-fa07-4905-8e5b-387418034c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '18:GP34' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 51.54
+                    },
+                    "uuid": "83a013ae-9a88-429a-b25a-32ab99719232"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '19:GP35' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 54.08
+                    },
+                    "uuid": "bd769aa3-7740-40b9-bc29-c4824279e18f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '20:GP36' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 56.62
+                    },
+                    "uuid": "f3020a0a-6fed-4051-bc3d-c123c242e7b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '21:GP37' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 61.7
+                    },
+                    "uuid": "9b9bd93c-bfc3-4edf-b46d-14049181ab55"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '22:GP38' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "f8cc38ff-54fe-4c25-853b-56f1a94187e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '23:GP39' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 66.78
+                    },
+                    "uuid": "d43055e3-fd11-4792-97d5-28b88f704973"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '2:GP2' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 36.3
+                    },
+                    "uuid": "6c1c91eb-b95e-41f9-988e-743d1ad96b2c"
+                },
+                {
+                    "description": "Segment of J_SERVO2 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 37.68
+                    },
+                    "uuid": "fff009e0-4ca3-460c-b35f-8624022c4ed8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO3 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 42.76
+                    },
+                    "uuid": "74a8e2ad-69b0-4eed-abcd-87a646cf758d"
+                },
+                {
+                    "description": "PCB text '3:GP3' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 41.38
+                    },
+                    "uuid": "86157d08-26b3-4c5e-9e3e-dc9640918e90"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO3 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 42.76
+                    },
+                    "uuid": "20168af6-9a87-466b-be37-df546e42ab79"
+                },
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 42.54
+                    },
+                    "uuid": "c3613517-a5e5-4a93-843a-2feea6e39d91"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 42.54
+                    },
+                    "uuid": "c3613517-a5e5-4a93-843a-2feea6e39d91"
+                },
+                {
+                    "description": "Segment of J_SERVO3 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 42.76
+                    },
+                    "uuid": "c4a97433-97f5-487a-823a-7272e9752ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.3
+                    },
+                    "uuid": "0269b9e9-0be8-4ee6-b786-e39dbdc35fbc"
+                },
+                {
+                    "description": "Segment of J_SERVO3 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 42.76
+                    },
+                    "uuid": "20168af6-9a87-466b-be37-df546e42ab79"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO3 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 42.76
+                    },
+                    "uuid": "2249d853-e972-4929-8d42-4d84e7fd704b"
+                },
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 45.3
+                    },
+                    "uuid": "9f2f25d0-8d58-4b65-a036-37cb0be8ae1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.3
+                    },
+                    "uuid": "0269b9e9-0be8-4ee6-b786-e39dbdc35fbc"
+                },
+                {
+                    "description": "Segment of J_SERVO3 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 42.76
+                    },
+                    "uuid": "2249d853-e972-4929-8d42-4d84e7fd704b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 45.3
+                    },
+                    "uuid": "9f2f25d0-8d58-4b65-a036-37cb0be8ae1f"
+                },
+                {
+                    "description": "Segment of J_SERVO3 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 42.76
+                    },
+                    "uuid": "c4a97433-97f5-487a-823a-7272e9752ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.3
+                    },
+                    "uuid": "6a718fba-99dd-4478-9c3a-0174bdfda678"
+                },
+                {
+                    "description": "Segment of J_SERVO5 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 47.84
+                    },
+                    "uuid": "729837c6-257e-480b-94d3-1ee171e07fdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO5 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 47.84
+                    },
+                    "uuid": "5db28c1b-c80b-4559-ac4a-7ccacdd472a1"
+                },
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.3
+                    },
+                    "uuid": "6a718fba-99dd-4478-9c3a-0174bdfda678"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO5 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.08
+                    },
+                    "uuid": "24990492-ed4b-4303-846d-0a540efc166c"
+                },
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 45.3
+                    },
+                    "uuid": "9f2f25d0-8d58-4b65-a036-37cb0be8ae1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO5 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 47.84
+                    },
+                    "uuid": "729837c6-257e-480b-94d3-1ee171e07fdc"
+                },
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 45.3
+                    },
+                    "uuid": "9f2f25d0-8d58-4b65-a036-37cb0be8ae1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.3
+                    },
+                    "uuid": "0269b9e9-0be8-4ee6-b786-e39dbdc35fbc"
+                },
+                {
+                    "description": "Segment of J_SERVO5 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.08
+                    },
+                    "uuid": "24990492-ed4b-4303-846d-0a540efc166c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 45.3
+                    },
+                    "uuid": "03e497d6-7c07-4785-b1ed-eed5f5b90c24"
+                },
+                {
+                    "description": "PCB text '4:GP4' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 43.92
+                    },
+                    "uuid": "d204b88e-e386-4655-b1d8-9c7355ea896a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO4 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 45.3
+                    },
+                    "uuid": "0269b9e9-0be8-4ee6-b786-e39dbdc35fbc"
+                },
+                {
+                    "description": "Segment of J_SERVO5 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 47.84
+                    },
+                    "uuid": "5db28c1b-c80b-4559-ac4a-7ccacdd472a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO5 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 47.84
+                    },
+                    "uuid": "5160d5a8-daf1-4810-8123-cd7ae59b29d1"
+                },
+                {
+                    "description": "PCB text '5:GP5' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 46.46
+                    },
+                    "uuid": "d5b98175-f0ea-431a-a6af-76f923f470bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO6 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 52.92
+                    },
+                    "uuid": "7e79180d-5ff5-4707-afe1-8e11b5a9dceb"
+                },
+                {
+                    "description": "PCB text '6:GP6' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 51.54
+                    },
+                    "uuid": "e58ea41e-7e48-4bfc-95e3-5b798605851c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 52.7
+                    },
+                    "uuid": "1743d807-bde6-45a2-8291-f72f9b7a42bf"
+                },
+                {
+                    "description": "Segment of J_SERVO6 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 52.92
+                    },
+                    "uuid": "c21375e1-ce5c-42cd-be17-5d819c0a1559"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 52.7
+                    },
+                    "uuid": "1743d807-bde6-45a2-8291-f72f9b7a42bf"
+                },
+                {
+                    "description": "Segment of J_SERVO6 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 52.92
+                    },
+                    "uuid": "8e766ce7-e23a-42c0-99d8-5c5e61e6d825"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO6 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 52.92
+                    },
+                    "uuid": "c21375e1-ce5c-42cd-be17-5d819c0a1559"
+                },
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.46
+                    },
+                    "uuid": "d9e0c6a2-fade-4bb0-976a-cb5788d2533a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO6 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 52.92
+                    },
+                    "uuid": "10f91b55-b546-4fca-9850-96e8ffa4ec64"
+                },
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 55.46
+                    },
+                    "uuid": "62e42e28-524a-48a2-a845-5b5b6a3d1a6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 55.46
+                    },
+                    "uuid": "62e42e28-524a-48a2-a845-5b5b6a3d1a6f"
+                },
+                {
+                    "description": "Segment of J_SERVO6 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 52.92
+                    },
+                    "uuid": "8e766ce7-e23a-42c0-99d8-5c5e61e6d825"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 55.46
+                    },
+                    "uuid": "62e42e28-524a-48a2-a845-5b5b6a3d1a6f"
+                },
+                {
+                    "description": "Segment of J_SERVO8 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.24
+                    },
+                    "uuid": "d9fbd567-33c0-4f60-b59e-a15a9ad976af"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 55.46
+                    },
+                    "uuid": "62e42e28-524a-48a2-a845-5b5b6a3d1a6f"
+                },
+                {
+                    "description": "Segment of J_SERVO8 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 58.0
+                    },
+                    "uuid": "b474f455-6cfd-4076-aa31-d581fcfeb588"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO6 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 52.92
+                    },
+                    "uuid": "10f91b55-b546-4fca-9850-96e8ffa4ec64"
+                },
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.46
+                    },
+                    "uuid": "d9e0c6a2-fade-4bb0-976a-cb5788d2533a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.46
+                    },
+                    "uuid": "265e44ce-aafd-490a-afc0-b55f5dd116ce"
+                },
+                {
+                    "description": "Segment of J_SERVO8 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 58.0
+                    },
+                    "uuid": "b474f455-6cfd-4076-aa31-d581fcfeb588"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.46
+                    },
+                    "uuid": "265e44ce-aafd-490a-afc0-b55f5dd116ce"
+                },
+                {
+                    "description": "Segment of J_SERVO8 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 58.0
+                    },
+                    "uuid": "9e749f19-f1cf-4069-99a2-e2bba8c4d960"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.46
+                    },
+                    "uuid": "d9e0c6a2-fade-4bb0-976a-cb5788d2533a"
+                },
+                {
+                    "description": "Segment of J_SERVO8 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.24
+                    },
+                    "uuid": "d9fbd567-33c0-4f60-b59e-a15a9ad976af"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '7:GP7' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 54.08
+                    },
+                    "uuid": "2124669a-e528-4d6e-86b8-b25c832e98fe"
+                },
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 55.46
+                    },
+                    "uuid": "3826f638-0a3b-4955-b536-c8b8876927d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO8 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 58.0
+                    },
+                    "uuid": "9e749f19-f1cf-4069-99a2-e2bba8c4d960"
+                },
+                {
+                    "description": "Segment of J_SERVO7 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 55.46
+                    },
+                    "uuid": "d9e0c6a2-fade-4bb0-976a-cb5788d2533a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '8:GP8' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 56.62
+                    },
+                    "uuid": "5f8cf740-f3b8-4c8a-9dea-2609ec38d95f"
+                },
+                {
+                    "description": "Segment of J_SERVO8 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 58.0
+                    },
+                    "uuid": "8b24c3d1-53fa-4395-ba5d-d36e43f17e69"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO9 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 63.08
+                    },
+                    "uuid": "4031dff4-83e2-4b85-92f3-8eaca63368c5"
+                },
+                {
+                    "description": "PCB text '9:GP9' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 61.7
+                    },
+                    "uuid": "bc418a25-7920-4d30-9dc3-8aa17d5977d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO0 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 32.6
+                    },
+                    "uuid": "11ab3de1-2af9-46ed-8925-e0104b74b766"
+                },
+                {
+                    "description": "PCB text '0:GP0' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 31.22
+                    },
+                    "uuid": "7c8b0f51-a5aa-40be-a67f-d21947666807"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '1:GP1' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 33.76
+                    },
+                    "uuid": "81d0ec48-a9ba-4d07-84e6-81dafd92ea7f"
+                },
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 35.14
+                    },
+                    "uuid": "bc0d4659-6d38-4fa0-8121-522b4c40ebb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D_CROWBAR_L on F.Silkscreen",
+                    "pos": {
+                        "x": 9.76,
+                        "y": 28.65
+                    },
+                    "uuid": "00f3b283-1073-417d-95c3-6714058fae10"
+                },
+                {
+                    "description": "PCB text 'S  +  -' on F.Silkscreen",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 28.5
+                    },
+                    "uuid": "fcce4925-4d47-44df-9ae3-4b7c8a98d45b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D_CROWBAR_L on F.Silkscreen",
+                    "pos": {
+                        "x": 8.38,
+                        "y": 18.43
+                    },
+                    "uuid": "12a3a732-c962-4f4d-8f84-0b10937cfb20"
+                },
+                {
+                    "description": "PCB text 'S  +  -' on F.Silkscreen",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 28.5
+                    },
+                    "uuid": "fcce4925-4d47-44df-9ae3-4b7c8a98d45b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 35.14
+                    },
+                    "uuid": "1af4f720-232a-4ec5-893b-46100bf5d0e6"
+                },
+                {
+                    "description": "Segment of J_SERVO2 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 34.92
+                    },
+                    "uuid": "ee23ad01-824c-4f76-ae13-c677456910be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 35.14
+                    },
+                    "uuid": "1af4f720-232a-4ec5-893b-46100bf5d0e6"
+                },
+                {
+                    "description": "Segment of J_SERVO2 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 37.68
+                    },
+                    "uuid": "94905071-af8f-481b-a6ea-8989a7f53378"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO0 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 32.6
+                    },
+                    "uuid": "1a1cb57f-9423-4851-84bf-a3d8a05e8b89"
+                },
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 35.14
+                    },
+                    "uuid": "1af4f720-232a-4ec5-893b-46100bf5d0e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 35.14
+                    },
+                    "uuid": "1af4f720-232a-4ec5-893b-46100bf5d0e6"
+                },
+                {
+                    "description": "Segment of J_SERVO0 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 32.6
+                    },
+                    "uuid": "e8f653b8-8b2b-437f-9c65-7d075763cdf8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO2 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 37.68
+                    },
+                    "uuid": "94905071-af8f-481b-a6ea-8989a7f53378"
+                },
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 35.14
+                    },
+                    "uuid": "c7e0abf6-6b8f-490e-91d7-6cda4612b105"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO2 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 37.68
+                    },
+                    "uuid": "416221df-9842-45fd-9a83-70173634f1f7"
+                },
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 35.14
+                    },
+                    "uuid": "c7e0abf6-6b8f-490e-91d7-6cda4612b105"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 35.14
+                    },
+                    "uuid": "1f03fa0e-8bf5-4809-82f0-3f2449802632"
+                },
+                {
+                    "description": "Segment of J_SERVO2 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 34.92
+                    },
+                    "uuid": "ee23ad01-824c-4f76-ae13-c677456910be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 35.14
+                    },
+                    "uuid": "1f03fa0e-8bf5-4809-82f0-3f2449802632"
+                },
+                {
+                    "description": "Segment of J_SERVO2 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 37.68
+                    },
+                    "uuid": "416221df-9842-45fd-9a83-70173634f1f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 35.14
+                    },
+                    "uuid": "1f03fa0e-8bf5-4809-82f0-3f2449802632"
+                },
+                {
+                    "description": "Segment of J_SERVO0 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 32.6
+                    },
+                    "uuid": "e8f653b8-8b2b-437f-9c65-7d075763cdf8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 35.14
+                    },
+                    "uuid": "1f03fa0e-8bf5-4809-82f0-3f2449802632"
+                },
+                {
+                    "description": "Segment of J_SERVO0 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 32.6
+                    },
+                    "uuid": "92e2a8d9-9598-471f-a961-a4494213eae6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO0 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 32.6
+                    },
+                    "uuid": "1a1cb57f-9423-4851-84bf-a3d8a05e8b89"
+                },
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 32.38
+                    },
+                    "uuid": "7d2b0665-a506-4ef4-92e8-7306bd9c94bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO1 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 32.38
+                    },
+                    "uuid": "7d2b0665-a506-4ef4-92e8-7306bd9c94bd"
+                },
+                {
+                    "description": "Segment of J_SERVO0 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 32.6
+                    },
+                    "uuid": "92e2a8d9-9598-471f-a961-a4494213eae6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO17 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 45.08
+                    },
+                    "uuid": "8edea63a-cbe3-44d2-9c63-d5e4f57d2df8"
+                },
+                {
+                    "description": "PCB text '17:GP33' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 46.46
+                    },
+                    "uuid": "b1c5cef2-fa07-4905-8e5b-387418034c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '18:GP34' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 51.54
+                    },
+                    "uuid": "83a013ae-9a88-429a-b25a-32ab99719232"
+                },
+                {
+                    "description": "Segment of J_SERVO18 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 50.16
+                    },
+                    "uuid": "a1482896-a2ff-4ee2-9f10-c8999bded5fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '19:GP35' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 54.08
+                    },
+                    "uuid": "bd769aa3-7740-40b9-bc29-c4824279e18f"
+                },
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 52.7
+                    },
+                    "uuid": "ee872944-2591-4d67-9f8f-199686e98aee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO20 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 55.24
+                    },
+                    "uuid": "ce3d37d3-3d94-475f-a10b-27a8c848e42a"
+                },
+                {
+                    "description": "PCB text '20:GP36' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 56.62
+                    },
+                    "uuid": "f3020a0a-6fed-4051-bc3d-c123c242e7b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.7
+                    },
+                    "uuid": "8a5c4630-0818-4849-a54f-9945f68e837d"
+                },
+                {
+                    "description": "Segment of J_SERVO18 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 50.16
+                    },
+                    "uuid": "afc8f691-a07a-486d-8987-be6aea38aa09"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO18 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 50.16
+                    },
+                    "uuid": "67c0563f-26be-4f01-87f0-a520bf614044"
+                },
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.7
+                    },
+                    "uuid": "8a5c4630-0818-4849-a54f-9945f68e837d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.7
+                    },
+                    "uuid": "08909f3a-fce9-4f97-b2cb-682314ab61a2"
+                },
+                {
+                    "description": "Segment of J_SERVO18 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.92
+                    },
+                    "uuid": "e70d46fd-9d4c-4977-b0ed-c5590c44365f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.7
+                    },
+                    "uuid": "08909f3a-fce9-4f97-b2cb-682314ab61a2"
+                },
+                {
+                    "description": "Segment of J_SERVO20 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 55.24
+                    },
+                    "uuid": "0dd593b5-2f80-46b1-8999-5bfab57cdbd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.7
+                    },
+                    "uuid": "08909f3a-fce9-4f97-b2cb-682314ab61a2"
+                },
+                {
+                    "description": "Segment of J_SERVO18 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 50.16
+                    },
+                    "uuid": "67c0563f-26be-4f01-87f0-a520bf614044"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.7
+                    },
+                    "uuid": "08909f3a-fce9-4f97-b2cb-682314ab61a2"
+                },
+                {
+                    "description": "Segment of J_SERVO20 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 55.24
+                    },
+                    "uuid": "424339a9-a38c-4b1e-a655-37b2a829be58"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 55.46
+                    },
+                    "uuid": "0f57ac49-a02a-4830-ac3b-02873ed7fe98"
+                },
+                {
+                    "description": "Segment of J_SERVO20 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 55.24
+                    },
+                    "uuid": "a5742b22-196f-4535-9970-e108cc903e2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 55.46
+                    },
+                    "uuid": "0f57ac49-a02a-4830-ac3b-02873ed7fe98"
+                },
+                {
+                    "description": "Segment of J_SERVO20 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 55.24
+                    },
+                    "uuid": "424339a9-a38c-4b1e-a655-37b2a829be58"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 52.7
+                    },
+                    "uuid": "b05face2-08a6-491a-8b41-2cdd7a330569"
+                },
+                {
+                    "description": "Segment of J_SERVO18 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 52.92
+                    },
+                    "uuid": "e70d46fd-9d4c-4977-b0ed-c5590c44365f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO20 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 55.24
+                    },
+                    "uuid": "0dd593b5-2f80-46b1-8999-5bfab57cdbd5"
+                },
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 52.7
+                    },
+                    "uuid": "b05face2-08a6-491a-8b41-2cdd7a330569"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO18 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 50.16
+                    },
+                    "uuid": "afc8f691-a07a-486d-8987-be6aea38aa09"
+                },
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 52.7
+                    },
+                    "uuid": "b05face2-08a6-491a-8b41-2cdd7a330569"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 45.3
+                    },
+                    "uuid": "777292c5-7c67-47b8-84e7-7a2d66cb0010"
+                },
+                {
+                    "description": "Segment of J_SERVO17 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 45.08
+                    },
+                    "uuid": "b1faeee4-f111-4827-bc5f-56a1dc0ac9e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO17 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 45.08
+                    },
+                    "uuid": "b1faeee4-f111-4827-bc5f-56a1dc0ac9e6"
+                },
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 42.54
+                    },
+                    "uuid": "f901f323-f575-4b42-98f2-2ee1f260a6be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 45.3
+                    },
+                    "uuid": "777292c5-7c67-47b8-84e7-7a2d66cb0010"
+                },
+                {
+                    "description": "Segment of J_SERVO17 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 45.08
+                    },
+                    "uuid": "e7666777-9743-4c80-952f-ee59e2979b33"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.54
+                    },
+                    "uuid": "294eb53c-9850-4939-8129-4ddec3285201"
+                },
+                {
+                    "description": "Segment of J_SERVO17 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 45.08
+                    },
+                    "uuid": "7d9cc155-b0a0-4953-bb29-9ad581073997"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO17 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 45.08
+                    },
+                    "uuid": "7d9cc155-b0a0-4953-bb29-9ad581073997"
+                },
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 42.54
+                    },
+                    "uuid": "f901f323-f575-4b42-98f2-2ee1f260a6be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.54
+                    },
+                    "uuid": "294eb53c-9850-4939-8129-4ddec3285201"
+                },
+                {
+                    "description": "Segment of J_SERVO17 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 45.08
+                    },
+                    "uuid": "e7666777-9743-4c80-952f-ee59e2979b33"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO15 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 40.0
+                    },
+                    "uuid": "687828d4-70d6-4d82-9946-7f38a801fb28"
+                },
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.54
+                    },
+                    "uuid": "e8bdcc10-d0d8-448a-bb30-65620db270e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO15 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 40.0
+                    },
+                    "uuid": "35795701-bcd3-4dd5-b3c7-57d6b989c5fe"
+                },
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.54
+                    },
+                    "uuid": "e8bdcc10-d0d8-448a-bb30-65620db270e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.54
+                    },
+                    "uuid": "294eb53c-9850-4939-8129-4ddec3285201"
+                },
+                {
+                    "description": "Segment of J_SERVO15 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.76
+                    },
+                    "uuid": "9517bdce-8273-46df-9d3c-76fc14470c79"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.54
+                    },
+                    "uuid": "294eb53c-9850-4939-8129-4ddec3285201"
+                },
+                {
+                    "description": "Segment of J_SERVO15 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 40.0
+                    },
+                    "uuid": "35795701-bcd3-4dd5-b3c7-57d6b989c5fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '16:GP32' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 43.92
+                    },
+                    "uuid": "374d1877-5df1-4007-bf05-cf2b392bc70e"
+                },
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 42.54
+                    },
+                    "uuid": "bbe3f914-0800-4bd0-99c4-f4989b72a6df"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO20 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 55.24
+                    },
+                    "uuid": "a5742b22-196f-4535-9970-e108cc903e2a"
+                },
+                {
+                    "description": "Segment of J_SERVO19 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 52.7
+                    },
+                    "uuid": "b05face2-08a6-491a-8b41-2cdd7a330569"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO21 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 60.32
+                    },
+                    "uuid": "6b721150-41c1-4911-ac6c-e9f2d6e9102c"
+                },
+                {
+                    "description": "PCB text '21:GP37' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 61.7
+                    },
+                    "uuid": "9b9bd93c-bfc3-4edf-b46d-14049181ab55"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO15 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 40.0
+                    },
+                    "uuid": "687828d4-70d6-4d82-9946-7f38a801fb28"
+                },
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 42.54
+                    },
+                    "uuid": "f901f323-f575-4b42-98f2-2ee1f260a6be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO15 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 42.76
+                    },
+                    "uuid": "9517bdce-8273-46df-9d3c-76fc14470c79"
+                },
+                {
+                    "description": "Segment of J_SERVO16 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 42.54
+                    },
+                    "uuid": "f901f323-f575-4b42-98f2-2ee1f260a6be"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 62.859999
+                    },
+                    "uuid": "1b2d8d80-5d19-4599-a761-218008fe5369"
+                },
+                {
+                    "description": "PCB text '22:GP38' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "f8cc38ff-54fe-4c25-853b-56f1a94187e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '23:GP39' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 66.78
+                    },
+                    "uuid": "d43055e3-fd11-4792-97d5-28b88f704973"
+                },
+                {
+                    "description": "Segment of J_SERVO23 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 65.4
+                    },
+                    "uuid": "e0098bda-ee6a-45eb-827a-14f57d37e6fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 65.619999
+                    },
+                    "uuid": "095cc4f1-2f02-43f9-832c-1566c685c20b"
+                },
+                {
+                    "description": "Segment of J_SERVO23 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 65.4
+                    },
+                    "uuid": "43f0954c-fd5d-4b39-8818-0f447058c963"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 65.619999
+                    },
+                    "uuid": "095cc4f1-2f02-43f9-832c-1566c685c20b"
+                },
+                {
+                    "description": "Segment of J_SERVO23 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 65.4
+                    },
+                    "uuid": "6e3411b6-0e8a-4ceb-bb2b-d39605b50ea2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO23 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 65.4
+                    },
+                    "uuid": "43f0954c-fd5d-4b39-8818-0f447058c963"
+                },
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 62.859999
+                    },
+                    "uuid": "fd5760da-ad99-43c8-a788-83691dab6c50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO23 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 65.4
+                    },
+                    "uuid": "71cf01c8-134c-4ddc-9a09-b3c36207c2c6"
+                },
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 62.859999
+                    },
+                    "uuid": "fd5760da-ad99-43c8-a788-83691dab6c50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO23 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 65.4
+                    },
+                    "uuid": "71cf01c8-134c-4ddc-9a09-b3c36207c2c6"
+                },
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 62.859999
+                    },
+                    "uuid": "780d9339-6253-4958-a938-b07ee6ab4810"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO23 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 65.4
+                    },
+                    "uuid": "6e3411b6-0e8a-4ceb-bb2b-d39605b50ea2"
+                },
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 62.859999
+                    },
+                    "uuid": "780d9339-6253-4958-a938-b07ee6ab4810"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO21 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 60.32
+                    },
+                    "uuid": "50f3e530-7244-4cf7-89e8-79d495ab91f6"
+                },
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 62.859999
+                    },
+                    "uuid": "fd5760da-ad99-43c8-a788-83691dab6c50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO21 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 63.08
+                    },
+                    "uuid": "e0af8424-3862-4c65-96e2-b759631523d7"
+                },
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 62.859999
+                    },
+                    "uuid": "fd5760da-ad99-43c8-a788-83691dab6c50"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO21 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 60.32
+                    },
+                    "uuid": "50f3e530-7244-4cf7-89e8-79d495ab91f6"
+                },
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 62.859999
+                    },
+                    "uuid": "83ee97c6-f065-474f-baaf-a241f9621433"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 62.859999
+                    },
+                    "uuid": "83ee97c6-f065-474f-baaf-a241f9621433"
+                },
+                {
+                    "description": "Segment of J_SERVO21 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 60.32
+                    },
+                    "uuid": "d307b17d-ea14-4a4f-83ed-ec4c6e64a846"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 62.859999
+                    },
+                    "uuid": "780d9339-6253-4958-a938-b07ee6ab4810"
+                },
+                {
+                    "description": "Segment of J_SERVO21 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 60.32
+                    },
+                    "uuid": "d307b17d-ea14-4a4f-83ed-ec4c6e64a846"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO22 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 62.859999
+                    },
+                    "uuid": "780d9339-6253-4958-a938-b07ee6ab4810"
+                },
+                {
+                    "description": "Segment of J_SERVO21 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 63.08
+                    },
+                    "uuid": "e0af8424-3862-4c65-96e2-b759631523d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 65.619999
+                    },
+                    "uuid": "3be58832-a7b8-402e-a85c-3d69bc669808"
+                },
+                {
+                    "description": "PCB text '10:GP10' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "7bdd6c56-436c-456d-a5ff-d704ccf2be64"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO11 on F.Silkscreen",
+                    "pos": {
+                        "x": 2.12,
+                        "y": 68.16
+                    },
+                    "uuid": "dc8d16a5-4f3d-4e4d-9a22-56f1cb7fcde6"
+                },
+                {
+                    "description": "PCB text '11:GP11' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 66.78
+                    },
+                    "uuid": "e80e9948-d4bc-4987-a566-c2a768199d85"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO11 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 68.16
+                    },
+                    "uuid": "37fcfdf0-fc3b-49b0-8ba8-28f1a6cae26c"
+                },
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.619999
+                    },
+                    "uuid": "cbc831b2-b185-4b05-b909-3699c7200176"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.619999
+                    },
+                    "uuid": "04c4db37-3996-424b-a6f8-848254b82cd5"
+                },
+                {
+                    "description": "Segment of J_SERVO11 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 68.16
+                    },
+                    "uuid": "37fcfdf0-fc3b-49b0-8ba8-28f1a6cae26c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.619999
+                    },
+                    "uuid": "04c4db37-3996-424b-a6f8-848254b82cd5"
+                },
+                {
+                    "description": "Segment of J_SERVO11 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 68.16
+                    },
+                    "uuid": "d1cc914d-aadc-418d-aecf-13abfbc16ec4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 65.619999
+                    },
+                    "uuid": "2c7bcb5e-e996-481c-bd5c-f09389df7690"
+                },
+                {
+                    "description": "Segment of J_SERVO11 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 68.16
+                    },
+                    "uuid": "d1cc914d-aadc-418d-aecf-13abfbc16ec4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO9 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 63.08
+                    },
+                    "uuid": "2537b253-2ba6-4a3b-85d4-fae4fbc14fe3"
+                },
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.619999
+                    },
+                    "uuid": "cbc831b2-b185-4b05-b909-3699c7200176"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO11 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.4
+                    },
+                    "uuid": "12e364f0-9ed7-4065-8176-906711f770c6"
+                },
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.619999
+                    },
+                    "uuid": "cbc831b2-b185-4b05-b909-3699c7200176"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.619999
+                    },
+                    "uuid": "cbc831b2-b185-4b05-b909-3699c7200176"
+                },
+                {
+                    "description": "Segment of J_SERVO9 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 63.08
+                    },
+                    "uuid": "f066a00e-d24b-4ce3-8fe5-edf02adbf3a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 62.859999
+                    },
+                    "uuid": "01eb6784-d152-4a25-9dca-af6558694f7c"
+                },
+                {
+                    "description": "Segment of J_SERVO9 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 63.08
+                    },
+                    "uuid": "2537b253-2ba6-4a3b-85d4-fae4fbc14fe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 62.859999
+                    },
+                    "uuid": "01eb6784-d152-4a25-9dca-af6558694f7c"
+                },
+                {
+                    "description": "Segment of J_SERVO9 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 63.08
+                    },
+                    "uuid": "996e1357-fc79-449a-be23-eabf841a2e3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 65.619999
+                    },
+                    "uuid": "2c7bcb5e-e996-481c-bd5c-f09389df7690"
+                },
+                {
+                    "description": "Segment of J_SERVO9 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 63.08
+                    },
+                    "uuid": "996e1357-fc79-449a-be23-eabf841a2e3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO11 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 65.4
+                    },
+                    "uuid": "12e364f0-9ed7-4065-8176-906711f770c6"
+                },
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 65.619999
+                    },
+                    "uuid": "2c7bcb5e-e996-481c-bd5c-f09389df7690"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO10 on F.Silkscreen",
+                    "pos": {
+                        "x": 9.96,
+                        "y": 65.619999
+                    },
+                    "uuid": "2c7bcb5e-e996-481c-bd5c-f09389df7690"
+                },
+                {
+                    "description": "Segment of J_SERVO9 on F.Silkscreen",
+                    "pos": {
+                        "x": 4.77,
+                        "y": 63.08
+                    },
+                    "uuid": "f066a00e-d24b-4ce3-8fe5-edf02adbf3a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO12 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 29.84
+                    },
+                    "uuid": "30efcff4-a781-4584-bc55-f07b791b247b"
+                },
+                {
+                    "description": "PCB text '12:GP12' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 31.22
+                    },
+                    "uuid": "4f5c1289-2bd9-42b5-9b43-7308c7c15ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 32.38
+                    },
+                    "uuid": "a99697c0-faa2-43ba-a844-3f2cf2c96ce1"
+                },
+                {
+                    "description": "PCB text '13:GP13' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 33.76
+                    },
+                    "uuid": "cef0072b-c7a1-404e-be17-e7c6d1456b96"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '14:GP14' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 36.3
+                    },
+                    "uuid": "2dd21814-2644-4dcc-b36b-45df1c87e98f"
+                },
+                {
+                    "description": "Segment of J_SERVO14 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 34.92
+                    },
+                    "uuid": "e3d7d6d1-5612-4904-b74e-c3c18b450bd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '15:GP15' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 41.38
+                    },
+                    "uuid": "833f9c7f-0b39-41bc-a602-f1b16a6598b4"
+                },
+                {
+                    "description": "Segment of J_SERVO15 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.88,
+                        "y": 40.0
+                    },
+                    "uuid": "8c39e772-37aa-456e-bd60-bf56f2728674"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D_CROWBAR_R on F.Silkscreen",
+                    "pos": {
+                        "x": 109.76,
+                        "y": 28.65
+                    },
+                    "uuid": "07a14aac-b39a-4b8b-8b45-8370fa0e39e8"
+                },
+                {
+                    "description": "PCB text '-  +  S' on F.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 28.5
+                    },
+                    "uuid": "44e3fead-e644-4f9f-85c2-7f352a48202d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '-  +  S' on F.Silkscreen",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 28.5
+                    },
+                    "uuid": "44e3fead-e644-4f9f-85c2-7f352a48202d"
+                },
+                {
+                    "description": "Segment of D_CROWBAR_R on F.Silkscreen",
+                    "pos": {
+                        "x": 108.38,
+                        "y": 18.43
+                    },
+                    "uuid": "92313a24-d88e-4fb6-9137-83b7eb102f27"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO14 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 34.92
+                    },
+                    "uuid": "6ed621f5-bbd1-43df-b80e-757684ec7831"
+                },
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 35.14
+                    },
+                    "uuid": "ec858a90-4b3c-468b-805b-6b3d6ae2ec16"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 32.38
+                    },
+                    "uuid": "285cd223-101b-4b40-89ca-9b60380f0137"
+                },
+                {
+                    "description": "Segment of J_SERVO14 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 34.92
+                    },
+                    "uuid": "6ed621f5-bbd1-43df-b80e-757684ec7831"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.38
+                    },
+                    "uuid": "289609d7-cb2c-4149-bad4-82e1dc6265d2"
+                },
+                {
+                    "description": "Segment of J_SERVO14 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 34.92
+                    },
+                    "uuid": "64367063-dfd7-480a-889d-2a1d2080e043"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO14 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 34.92
+                    },
+                    "uuid": "64367063-dfd7-480a-889d-2a1d2080e043"
+                },
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 35.14
+                    },
+                    "uuid": "ec858a90-4b3c-468b-805b-6b3d6ae2ec16"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO12 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.6
+                    },
+                    "uuid": "17614e08-4b79-42d7-8956-1044fbecb274"
+                },
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.38
+                    },
+                    "uuid": "289609d7-cb2c-4149-bad4-82e1dc6265d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO14 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 34.92
+                    },
+                    "uuid": "0850f34e-7773-4ba4-a2a2-957187a66123"
+                },
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.38
+                    },
+                    "uuid": "289609d7-cb2c-4149-bad4-82e1dc6265d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.38
+                    },
+                    "uuid": "289609d7-cb2c-4149-bad4-82e1dc6265d2"
+                },
+                {
+                    "description": "Segment of J_SERVO12 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 29.84
+                    },
+                    "uuid": "b6c0ef25-e3aa-47ca-abed-88b24e6c690d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO12 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.6
+                    },
+                    "uuid": "17614e08-4b79-42d7-8956-1044fbecb274"
+                },
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 32.38
+                    },
+                    "uuid": "285cd223-101b-4b40-89ca-9b60380f0137"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO14 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 34.92
+                    },
+                    "uuid": "0850f34e-7773-4ba4-a2a2-957187a66123"
+                },
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 32.38
+                    },
+                    "uuid": "285cd223-101b-4b40-89ca-9b60380f0137"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 32.38
+                    },
+                    "uuid": "285cd223-101b-4b40-89ca-9b60380f0137"
+                },
+                {
+                    "description": "Segment of J_SERVO12 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 29.84
+                    },
+                    "uuid": "40c3f69f-1b05-45d4-b9f8-7dfbb4f20404"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.38
+                    },
+                    "uuid": "23822e78-bc35-45cf-9e67-7757f0668fcb"
+                },
+                {
+                    "description": "Segment of J_SERVO12 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.04,
+                        "y": 29.84
+                    },
+                    "uuid": "40c3f69f-1b05-45d4-b9f8-7dfbb4f20404"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J_SERVO13 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 32.38
+                    },
+                    "uuid": "23822e78-bc35-45cf-9e67-7757f0668fcb"
+                },
+                {
+                    "description": "Segment of J_SERVO12 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.23,
+                        "y": 29.84
+                    },
+                    "uuid": "b6c0ef25-e3aa-47ca-abed-88b24e6c690d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '2:GP2' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 36.3
+                    },
+                    "uuid": "6c1c91eb-b95e-41f9-988e-743d1ad96b2c"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_2] of J_SERVO2",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 36.3
+                    },
+                    "uuid": "f24e41bc-5064-4766-ba1d-c70b7e3191ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '3:GP3' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 41.38
+                    },
+                    "uuid": "86157d08-26b3-4c5e-9e3e-dc9640918e90"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_3] of J_SERVO3",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 41.38
+                    },
+                    "uuid": "81774e09-c55e-43cb-86dd-4bccd3307527"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '4:GP4' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 43.92
+                    },
+                    "uuid": "d204b88e-e386-4655-b1d8-9c7355ea896a"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_4] of J_SERVO4",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 43.92
+                    },
+                    "uuid": "22e3b935-bfc4-4024-803c-846162d7a748"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '5:GP5' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 46.46
+                    },
+                    "uuid": "d5b98175-f0ea-431a-a6af-76f923f470bd"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_5] of J_SERVO5",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 46.46
+                    },
+                    "uuid": "d9132086-799d-443c-ba8c-3968270c11fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '6:GP6' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 51.54
+                    },
+                    "uuid": "e58ea41e-7e48-4bfc-95e3-5b798605851c"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_6] of J_SERVO6",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 51.54
+                    },
+                    "uuid": "4578c90b-b05d-4178-b197-cedd2abc4456"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '7:GP7' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 54.08
+                    },
+                    "uuid": "2124669a-e528-4d6e-86b8-b25c832e98fe"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_7] of J_SERVO7",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 54.08
+                    },
+                    "uuid": "6fb04e10-eb31-4614-9671-629659e529ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '8:GP8' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 56.62
+                    },
+                    "uuid": "5f8cf740-f3b8-4c8a-9dea-2609ec38d95f"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_8] of J_SERVO8",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 56.62
+                    },
+                    "uuid": "b8e7b206-5fbf-4b1c-8355-6dcaccdaf1f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '9:GP9' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 61.7
+                    },
+                    "uuid": "bc418a25-7920-4d30-9dc3-8aa17d5977d2"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_9] of J_SERVO9",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 61.7
+                    },
+                    "uuid": "3923e1e2-13e3-4d5b-8a9b-39af3916d6db"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '0:GP0' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 31.22
+                    },
+                    "uuid": "7c8b0f51-a5aa-40be-a67f-d21947666807"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_0] of J_SERVO0",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 31.22
+                    },
+                    "uuid": "f838268b-aef0-4e58-8d45-26dd78b8fbb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '1:GP1' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 33.76
+                    },
+                    "uuid": "81d0ec48-a9ba-4d07-84e6-81dafd92ea7f"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_1] of J_SERVO1",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 33.76
+                    },
+                    "uuid": "e761b94d-5622-4f33-86dc-a90c591eef15"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '17:GP33' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 46.46
+                    },
+                    "uuid": "b1c5cef2-fa07-4905-8e5b-387418034c32"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_17] of J_SERVO17",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 46.46
+                    },
+                    "uuid": "a1898be6-3bf1-4b9b-b62b-1fd6feac176f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '18:GP34' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 51.54
+                    },
+                    "uuid": "83a013ae-9a88-429a-b25a-32ab99719232"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_18] of J_SERVO18",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 51.54
+                    },
+                    "uuid": "bce42a5d-b510-4d53-8a61-16ec115a18d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '19:GP35' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 54.08
+                    },
+                    "uuid": "bd769aa3-7740-40b9-bc29-c4824279e18f"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_19] of J_SERVO19",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 54.08
+                    },
+                    "uuid": "8f6e0b99-17ae-4c03-8c5d-6d8b492a86db"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '20:GP36' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 56.62
+                    },
+                    "uuid": "f3020a0a-6fed-4051-bc3d-c123c242e7b3"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_20] of J_SERVO20",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 56.62
+                    },
+                    "uuid": "d2accd62-2d4b-459c-bf5c-413968f80f39"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '21:GP37' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 61.7
+                    },
+                    "uuid": "9b9bd93c-bfc3-4edf-b46d-14049181ab55"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_21] of J_SERVO21",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 61.7
+                    },
+                    "uuid": "4314f420-015e-4590-8007-f625a5ac101b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '22:GP38' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "f8cc38ff-54fe-4c25-853b-56f1a94187e7"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_22] of J_SERVO22",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "a68233dd-6023-4ce0-ab32-e5049a25c145"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '23:GP39' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 66.78
+                    },
+                    "uuid": "d43055e3-fd11-4792-97d5-28b88f704973"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_23] of J_SERVO23",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 66.78
+                    },
+                    "uuid": "13d7f94c-bb0f-48a3-ac40-9320b7776593"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '10:GP10' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "7bdd6c56-436c-456d-a5ff-d704ccf2be64"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_10] of J_SERVO10",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 64.239999
+                    },
+                    "uuid": "8e41205f-0074-4ce7-b78d-9b80068ba630"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '11:GP11' on F.Silkscreen",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 66.78
+                    },
+                    "uuid": "e80e9948-d4bc-4987-a566-c2a768199d85"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_11] of J_SERVO11",
+                    "pos": {
+                        "x": 3.5,
+                        "y": 66.78
+                    },
+                    "uuid": "24b5669e-ebf3-4380-9834-02ff3415e559"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '12:GP12' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 31.22
+                    },
+                    "uuid": "4f5c1289-2bd9-42b5-9b43-7308c7c15ea8"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_12] of J_SERVO12",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 31.22
+                    },
+                    "uuid": "734fef72-75f3-4ecf-a42b-00a6e4763b23"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '13:GP13' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 33.76
+                    },
+                    "uuid": "cef0072b-c7a1-404e-be17-e7c6d1456b96"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_13] of J_SERVO13",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 33.76
+                    },
+                    "uuid": "27ca9159-8d2f-453f-9052-a6e2bf3d180c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '14:GP14' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 36.3
+                    },
+                    "uuid": "2dd21814-2644-4dcc-b36b-45df1c87e98f"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_14] of J_SERVO14",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 36.3
+                    },
+                    "uuid": "2bce50b2-b0da-4aa7-b492-c096ed8d2220"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '15:GP15' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 41.38
+                    },
+                    "uuid": "833f9c7f-0b39-41bc-a602-f1b16a6598b4"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_15] of J_SERVO15",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 41.38
+                    },
+                    "uuid": "27142b9c-b3f2-4d99-8062-6b3ba71c56b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '16:GP32' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 43.92
+                    },
+                    "uuid": "374d1877-5df1-4007-bf05-cf2b392bc70e"
+                },
+                {
+                    "description": "PTH pad 1 [/SERVO_SIG_16] of J_SERVO16",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 43.92
+                    },
+                    "uuid": "6f165c47-0023-4e3c-86c0-cc99ff75c393"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

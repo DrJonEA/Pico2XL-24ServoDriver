@@ -1,0 +1,1335 @@
+{
+  "intent": {
+    "edge": {
+      "U_MCU": "top",
+      "J_PWR_L": "top",
+      "J_PWR_5V": "top",
+      "J_PWR_R": "top",
+      "J_SERVO0": "left",
+      "J_SERVO1": "left",
+      "J_SERVO2": "left",
+      "J_SERVO3": "left",
+      "J_SERVO4": "left",
+      "J_SERVO5": "left",
+      "J_SERVO6": "left",
+      "J_SERVO7": "left",
+      "J_SERVO8": "left",
+      "J_SERVO9": "left",
+      "J_SERVO10": "left",
+      "J_SERVO11": "left",
+      "J_SERVO12": "right",
+      "J_SERVO13": "right",
+      "J_SERVO14": "right",
+      "J_SERVO15": "right",
+      "J_SERVO16": "right",
+      "J_SERVO17": "right",
+      "J_SERVO18": "right",
+      "J_SERVO19": "right",
+      "J_SERVO20": "right",
+      "J_SERVO21": "right",
+      "J_SERVO22": "right",
+      "J_SERVO23": "right",
+      "J_UART0": "bottom",
+      "J_UART1": "bottom",
+      "J_I2C0": "bottom",
+      "J_I2C1": "bottom"
+    },
+    "edgeAt": {
+      "J_UART0": 25,
+      "J_UART1": 45,
+      "J_I2C0": 65,
+      "J_I2C1": 85
+    },
+    "chain": [
+      [
+        "J_SERVO0",
+        "J_SERVO1",
+        "J_SERVO2",
+        "J_SERVO3",
+        "J_SERVO4",
+        "J_SERVO5",
+        "J_SERVO6",
+        "J_SERVO7",
+        "J_SERVO8",
+        "J_SERVO9",
+        "J_SERVO10",
+        "J_SERVO11"
+      ],
+      [
+        "J_SERVO12",
+        "J_SERVO13",
+        "J_SERVO14",
+        "J_SERVO15",
+        "J_SERVO16",
+        "J_SERVO17",
+        "J_SERVO18",
+        "J_SERVO19",
+        "J_SERVO20",
+        "J_SERVO21",
+        "J_SERVO22",
+        "J_SERVO23"
+      ],
+      [
+        "J_PWR_L",
+        "F1",
+        "D_CROWBAR_L",
+        "C_BULK_L",
+        "R_LED_L",
+        "LED_PWR_L"
+      ],
+      [
+        "J_PWR_R",
+        "F2",
+        "D_CROWBAR_R",
+        "C_BULK_R",
+        "R_LED_R",
+        "LED_PWR_R"
+      ],
+      [
+        "J_PWR_5V",
+        "L_FB1",
+        "D_VSYS"
+      ],
+      [
+        "J_UART0",
+        "J_UART1",
+        "J_I2C0",
+        "J_I2C1"
+      ]
+    ],
+    "groups": [
+      {
+        "refs": [
+          "U1",
+          "C1",
+          "RN_PD1",
+          "RN_SERVO1",
+          "R_OE"
+        ],
+        "near": "J_SERVO4"
+      },
+      {
+        "refs": [
+          "U2",
+          "C2",
+          "RN_PD2",
+          "RN_SERVO2"
+        ],
+        "near": "J_SERVO11"
+      },
+      {
+        "refs": [
+          "U3",
+          "C3",
+          "RN_PD3",
+          "RN_SERVO3"
+        ],
+        "near": "J_SERVO19"
+      },
+      {
+        "refs": [
+          "J_PWR_L",
+          "F1",
+          "D_CROWBAR_L",
+          "C_BULK_L",
+          "R_LED_L",
+          "LED_PWR_L"
+        ],
+        "near": "J_SERVO5"
+      },
+      {
+        "refs": [
+          "J_PWR_R",
+          "F2",
+          "D_CROWBAR_R",
+          "C_BULK_R",
+          "R_LED_R",
+          "LED_PWR_R"
+        ],
+        "near": "J_SERVO17"
+      },
+      {
+        "refs": [
+          "J_PWR_5V",
+          "L_FB1",
+          "D_VSYS",
+          "D_5V_EXT",
+          "D_5V_VBUS",
+          "C_5V",
+          "R_LED_5V",
+          "LED_PWR_5V"
+        ],
+        "near": "U_MCU"
+      },
+      {
+        "refs": [
+          "J_UART0",
+          "J_UART0_SEL"
+        ]
+      },
+      {
+        "refs": [
+          "J_UART1",
+          "J_UART1_SEL"
+        ]
+      },
+      {
+        "refs": [
+          "J_I2C0",
+          "J_I2C0_PU",
+          "R_PU1",
+          "R_PU2"
+        ]
+      },
+      {
+        "refs": [
+          "J_I2C1",
+          "J_I2C1_PU",
+          "R_PU3",
+          "R_PU4"
+        ]
+      },
+      {
+        "refs": [
+          "J_SERVO0",
+          "J_SERVO1",
+          "J_SERVO2",
+          "J_SERVO3",
+          "J_SERVO4",
+          "J_SERVO5",
+          "J_SERVO6",
+          "J_SERVO7",
+          "J_SERVO8",
+          "J_SERVO9",
+          "J_SERVO10",
+          "J_SERVO11"
+        ]
+      },
+      {
+        "refs": [
+          "J_SERVO12",
+          "J_SERVO13",
+          "J_SERVO14",
+          "J_SERVO15",
+          "J_SERVO16",
+          "J_SERVO17",
+          "J_SERVO18",
+          "J_SERVO19",
+          "J_SERVO20",
+          "J_SERVO21",
+          "J_SERVO22",
+          "J_SERVO23"
+        ]
+      },
+      {
+        "refs": [
+          "J_PWR_L",
+          "F1",
+          "D_CROWBAR_L",
+          "C_BULK_L",
+          "R_LED_L",
+          "LED_PWR_L"
+        ]
+      },
+      {
+        "refs": [
+          "J_PWR_R",
+          "F2",
+          "D_CROWBAR_R",
+          "C_BULK_R",
+          "R_LED_R",
+          "LED_PWR_R"
+        ]
+      },
+      {
+        "refs": [
+          "J_PWR_5V",
+          "L_FB1",
+          "D_VSYS"
+        ]
+      },
+      {
+        "refs": [
+          "J_UART0",
+          "J_UART1",
+          "J_I2C0",
+          "J_I2C1"
+        ]
+      }
+    ],
+    "near": [
+      {
+        "ref": "C1",
+        "anchor": "U1",
+        "maxMm": 5
+      },
+      {
+        "ref": "C2",
+        "anchor": "U2",
+        "maxMm": 5
+      },
+      {
+        "ref": "C3",
+        "anchor": "U3",
+        "maxMm": 5
+      },
+      {
+        "ref": "RN_PD1",
+        "anchor": "U1",
+        "maxMm": 8
+      },
+      {
+        "ref": "RN_SERVO1",
+        "anchor": "U1",
+        "maxMm": 8
+      },
+      {
+        "ref": "RN_PD2",
+        "anchor": "U2",
+        "maxMm": 8
+      },
+      {
+        "ref": "RN_SERVO2",
+        "anchor": "U2",
+        "maxMm": 8
+      },
+      {
+        "ref": "RN_PD3",
+        "anchor": "U3",
+        "maxMm": 8
+      },
+      {
+        "ref": "RN_SERVO3",
+        "anchor": "U3",
+        "maxMm": 8
+      },
+      {
+        "ref": "C4",
+        "anchor": "J_SERVO1",
+        "maxMm": 6
+      },
+      {
+        "ref": "C5",
+        "anchor": "J_SERVO4",
+        "maxMm": 6
+      },
+      {
+        "ref": "C6",
+        "anchor": "J_SERVO7",
+        "maxMm": 6
+      },
+      {
+        "ref": "C7",
+        "anchor": "J_SERVO10",
+        "maxMm": 6
+      },
+      {
+        "ref": "C8",
+        "anchor": "J_SERVO13",
+        "maxMm": 6
+      },
+      {
+        "ref": "C9",
+        "anchor": "J_SERVO16",
+        "maxMm": 6
+      },
+      {
+        "ref": "C10",
+        "anchor": "J_SERVO19",
+        "maxMm": 6
+      },
+      {
+        "ref": "C11",
+        "anchor": "J_SERVO22",
+        "maxMm": 6
+      },
+      {
+        "ref": "C_BULK_L",
+        "anchor": "J_SERVO5",
+        "maxMm": 10
+      },
+      {
+        "ref": "C_BULK_R",
+        "anchor": "J_SERVO17",
+        "maxMm": 10
+      },
+      {
+        "ref": "J_UART0_SEL",
+        "anchor": "J_UART0",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_UART1_SEL",
+        "anchor": "J_UART1",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_I2C0_PU",
+        "anchor": "J_I2C0",
+        "maxMm": 6
+      },
+      {
+        "ref": "R_PU1",
+        "anchor": "J_I2C0",
+        "maxMm": 8
+      },
+      {
+        "ref": "R_PU2",
+        "anchor": "J_I2C0",
+        "maxMm": 8
+      },
+      {
+        "ref": "J_I2C1_PU",
+        "anchor": "J_I2C1",
+        "maxMm": 6
+      },
+      {
+        "ref": "R_PU3",
+        "anchor": "J_I2C1",
+        "maxMm": 8
+      },
+      {
+        "ref": "R_PU4",
+        "anchor": "J_I2C1",
+        "maxMm": 8
+      },
+      {
+        "ref": "C_5V",
+        "anchor": "D_5V_EXT",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO1",
+        "anchor": "J_SERVO0",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO2",
+        "anchor": "J_SERVO1",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO3",
+        "anchor": "J_SERVO2",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO4",
+        "anchor": "J_SERVO3",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO5",
+        "anchor": "J_SERVO4",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO6",
+        "anchor": "J_SERVO5",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO7",
+        "anchor": "J_SERVO6",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO8",
+        "anchor": "J_SERVO7",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO9",
+        "anchor": "J_SERVO8",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO10",
+        "anchor": "J_SERVO9",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO11",
+        "anchor": "J_SERVO10",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO13",
+        "anchor": "J_SERVO12",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO14",
+        "anchor": "J_SERVO13",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO15",
+        "anchor": "J_SERVO14",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO16",
+        "anchor": "J_SERVO15",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO17",
+        "anchor": "J_SERVO16",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO18",
+        "anchor": "J_SERVO17",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO19",
+        "anchor": "J_SERVO18",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO20",
+        "anchor": "J_SERVO19",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO21",
+        "anchor": "J_SERVO20",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO22",
+        "anchor": "J_SERVO21",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_SERVO23",
+        "anchor": "J_SERVO22",
+        "maxMm": 6
+      },
+      {
+        "ref": "F1",
+        "anchor": "J_PWR_L",
+        "maxMm": 6
+      },
+      {
+        "ref": "D_CROWBAR_L",
+        "anchor": "F1",
+        "maxMm": 6
+      },
+      {
+        "ref": "R_LED_L",
+        "anchor": "C_BULK_L",
+        "maxMm": 6
+      },
+      {
+        "ref": "LED_PWR_L",
+        "anchor": "R_LED_L",
+        "maxMm": 6
+      },
+      {
+        "ref": "F2",
+        "anchor": "J_PWR_R",
+        "maxMm": 6
+      },
+      {
+        "ref": "D_CROWBAR_R",
+        "anchor": "F2",
+        "maxMm": 6
+      },
+      {
+        "ref": "R_LED_R",
+        "anchor": "C_BULK_R",
+        "maxMm": 6
+      },
+      {
+        "ref": "LED_PWR_R",
+        "anchor": "R_LED_R",
+        "maxMm": 6
+      },
+      {
+        "ref": "L_FB1",
+        "anchor": "J_PWR_5V",
+        "maxMm": 6
+      },
+      {
+        "ref": "D_VSYS",
+        "anchor": "L_FB1",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_UART1",
+        "anchor": "J_UART0",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_I2C0",
+        "anchor": "J_UART1",
+        "maxMm": 6
+      },
+      {
+        "ref": "J_I2C1",
+        "anchor": "J_I2C0",
+        "maxMm": 6
+      }
+    ],
+    "keepouts": [],
+    "product": {
+      "edgeFacing": {
+        "U_MCU": "top",
+        "J_PWR_5V": "top",
+        "J_PWR_L": "top",
+        "J_PWR_R": "top"
+      },
+      "opening": [],
+      "stated": [
+        "U_MCU"
+      ],
+      "keepouts": [],
+      "matingRoom": [],
+      "hotLoops": [],
+      "regions": [],
+      "partHeightMm": {
+        "C1": 3,
+        "C10": 3,
+        "C11": 3,
+        "C2": 3,
+        "C3": 3,
+        "C4": 3,
+        "C5": 3,
+        "C6": 3,
+        "C7": 3,
+        "C8": 3,
+        "C9": 3,
+        "C_5V": 12,
+        "C_BULK_L": 12,
+        "C_BULK_R": 12,
+        "D_5V_EXT": 1.75,
+        "D_5V_VBUS": 1.75,
+        "D_CROWBAR_L": 1.75,
+        "D_CROWBAR_R": 1.75,
+        "D_VSYS": 1.75,
+        "F1": 3,
+        "F2": 3,
+        "H1": 3,
+        "H2": 3,
+        "H3": 3,
+        "H4": 3,
+        "J_I2C0": 8.5,
+        "J_I2C0_PU": 8.5,
+        "J_I2C1": 8.5,
+        "J_I2C1_PU": 8.5,
+        "J_PWR_5V": 10,
+        "J_PWR_L": 10,
+        "J_PWR_R": 10,
+        "J_SERVO0": 8.5,
+        "J_SERVO1": 8.5,
+        "J_SERVO10": 8.5,
+        "J_SERVO11": 8.5,
+        "J_SERVO12": 8.5,
+        "J_SERVO13": 8.5,
+        "J_SERVO14": 8.5,
+        "J_SERVO15": 8.5,
+        "J_SERVO16": 8.5,
+        "J_SERVO17": 8.5,
+        "J_SERVO18": 8.5,
+        "J_SERVO19": 8.5,
+        "J_SERVO2": 8.5,
+        "J_SERVO20": 8.5,
+        "J_SERVO21": 8.5,
+        "J_SERVO22": 8.5,
+        "J_SERVO23": 8.5,
+        "J_SERVO3": 8.5,
+        "J_SERVO4": 8.5,
+        "J_SERVO5": 8.5,
+        "J_SERVO6": 8.5,
+        "J_SERVO7": 8.5,
+        "J_SERVO8": 8.5,
+        "J_SERVO9": 8.5,
+        "J_UART0": 8.5,
+        "J_UART0_SEL": 8.5,
+        "J_UART1": 8.5,
+        "J_UART1_SEL": 8.5,
+        "LED_PWR_5V": 3,
+        "LED_PWR_L": 3,
+        "LED_PWR_R": 3,
+        "L_FB1": 3,
+        "RN_PD1": 3,
+        "RN_PD2": 3,
+        "RN_PD3": 3,
+        "RN_SERVO1": 3,
+        "RN_SERVO2": 3,
+        "RN_SERVO3": 3,
+        "R_LED_5V": 3,
+        "R_LED_L": 3,
+        "R_LED_R": 3,
+        "R_OE": 3,
+        "R_PU1": 3,
+        "R_PU2": 3,
+        "R_PU3": 3,
+        "R_PU4": 3,
+        "U1": 3,
+        "U2": 3,
+        "U3": 3,
+        "U_MCU": 3
+      },
+      "userSide": "F",
+      "userOperated": []
+    },
+    "fixed": {
+      "H1": {
+        "x_mm": 3.71,
+        "y_mm": 3.71,
+        "rot_deg": 0,
+        "hole": true
+      },
+      "H2": {
+        "x_mm": 131.29,
+        "y_mm": 3.71,
+        "rot_deg": 0,
+        "hole": true
+      },
+      "H3": {
+        "x_mm": 3.71,
+        "y_mm": 136.29,
+        "rot_deg": 0,
+        "hole": true
+      },
+      "H4": {
+        "x_mm": 131.29,
+        "y_mm": 136.29,
+        "rot_deg": 0,
+        "hole": true
+      }
+    }
+  },
+  "stats": {
+    "total": 82,
+    "placed": 82,
+    "matrix": 0,
+    "edge": 36,
+    "decoupling": 11,
+    "unplaced": [],
+    "overlapCount": 0,
+    "ratsnestMm": 9098.518896887635,
+    "seedRatsnestMm": 9608.295007252107,
+    "edgeSpills": []
+  },
+  "placements": [
+    {
+      "ref": "C_5V",
+      "x_mm": 48.56,
+      "y_mm": 32.15,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "C_BULK_L",
+      "x_mm": 28.05,
+      "y_mm": 50.31,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "C_BULK_R",
+      "x_mm": 40.72,
+      "y_mm": 50.31,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "C1",
+      "x_mm": 54.15,
+      "y_mm": 25.64,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "C2",
+      "x_mm": 71.31,
+      "y_mm": 50.94,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "C3",
+      "x_mm": 92.46,
+      "y_mm": 25.91,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "C4",
+      "x_mm": 9.56,
+      "y_mm": 25.48,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "C5",
+      "x_mm": 9.7,
+      "y_mm": 55.46,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "C6",
+      "x_mm": 9.99,
+      "y_mm": 84.25,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "C7",
+      "x_mm": 10.45,
+      "y_mm": 114.51,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "C8",
+      "x_mm": 124.56,
+      "y_mm": 30.31,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "C9",
+      "x_mm": 124.77,
+      "y_mm": 58.99,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "C10",
+      "x_mm": 124.81,
+      "y_mm": 84.85,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "C11",
+      "x_mm": 124.89,
+      "y_mm": 114.65,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "D_5V_EXT",
+      "x_mm": 23.25,
+      "y_mm": 39.23,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "D_5V_VBUS",
+      "x_mm": 19.9,
+      "y_mm": 43.83,
+      "rot_deg": 180,
+      "side": "F"
+    },
+    {
+      "ref": "D_CROWBAR_L",
+      "x_mm": 27.1,
+      "y_mm": 33.27,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "D_CROWBAR_R",
+      "x_mm": 39.77,
+      "y_mm": 33.27,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "D_VSYS",
+      "x_mm": 15.38,
+      "y_mm": 35.29,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "F1",
+      "x_mm": 29.76,
+      "y_mm": 15.85,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "F2",
+      "x_mm": 42.42,
+      "y_mm": 15.85,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "H1",
+      "x_mm": 3.71,
+      "y_mm": 3.71,
+      "rot_deg": 0,
+      "side": "F",
+      "fixed": true
+    },
+    {
+      "ref": "H2",
+      "x_mm": 131.29,
+      "y_mm": 3.71,
+      "rot_deg": 0,
+      "side": "F",
+      "fixed": true
+    },
+    {
+      "ref": "H3",
+      "x_mm": 3.71,
+      "y_mm": 136.29,
+      "rot_deg": 0,
+      "side": "F",
+      "fixed": true
+    },
+    {
+      "ref": "H4",
+      "x_mm": 131.29,
+      "y_mm": 136.29,
+      "rot_deg": 0,
+      "side": "F",
+      "fixed": true
+    },
+    {
+      "ref": "J_I2C0",
+      "x_mm": 61.19,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_I2C0_PU",
+      "x_mm": 33.65,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "J_I2C1",
+      "x_mm": 81.19,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_I2C1_PU",
+      "x_mm": 53.9,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "J_PWR_5V",
+      "x_mm": 17.92,
+      "y_mm": 5.35,
+      "rot_deg": 180,
+      "side": "F",
+      "fixed": true,
+      "edge": true
+    },
+    {
+      "ref": "J_PWR_L",
+      "x_mm": 30.6,
+      "y_mm": 5.35,
+      "rot_deg": 180,
+      "side": "F",
+      "fixed": true,
+      "edge": true
+    },
+    {
+      "ref": "J_PWR_R",
+      "x_mm": 43.26,
+      "y_mm": 5.35,
+      "rot_deg": 180,
+      "side": "F",
+      "fixed": true,
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO0",
+      "x_mm": 3.02,
+      "y_mm": 11.8,
+      "rot_deg": 0,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO1",
+      "x_mm": 3.02,
+      "y_mm": 21.92,
+      "rot_deg": 0,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO2",
+      "x_mm": 3.02,
+      "y_mm": 32.04,
+      "rot_deg": 0,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO3",
+      "x_mm": 3.02,
+      "y_mm": 42.16,
+      "rot_deg": 0,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO4",
+      "x_mm": 3.02,
+      "y_mm": 52.28,
+      "rot_deg": 0,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO5",
+      "x_mm": 3.02,
+      "y_mm": 62.4,
+      "rot_deg": 0,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO6",
+      "x_mm": 3.02,
+      "y_mm": 77.6,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO7",
+      "x_mm": 3.02,
+      "y_mm": 87.72,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO8",
+      "x_mm": 3.02,
+      "y_mm": 97.84,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO9",
+      "x_mm": 3.02,
+      "y_mm": 107.96,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO10",
+      "x_mm": 3.02,
+      "y_mm": 118.08,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO11",
+      "x_mm": 3.02,
+      "y_mm": 128.2,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO12",
+      "x_mm": 131.98,
+      "y_mm": 16.88,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO13",
+      "x_mm": 131.98,
+      "y_mm": 27,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO14",
+      "x_mm": 131.98,
+      "y_mm": 37.12,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO15",
+      "x_mm": 131.98,
+      "y_mm": 47.24,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO16",
+      "x_mm": 131.98,
+      "y_mm": 57.36,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO17",
+      "x_mm": 131.98,
+      "y_mm": 67.48,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO18",
+      "x_mm": 131.98,
+      "y_mm": 77.6,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO19",
+      "x_mm": 131.98,
+      "y_mm": 87.72,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO20",
+      "x_mm": 131.98,
+      "y_mm": 97.84,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO21",
+      "x_mm": 131.98,
+      "y_mm": 107.96,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO22",
+      "x_mm": 131.98,
+      "y_mm": 118.08,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_SERVO23",
+      "x_mm": 131.98,
+      "y_mm": 128.2,
+      "rot_deg": 180,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_UART0",
+      "x_mm": 21.19,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_UART0_SEL",
+      "x_mm": 114.15,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "J_UART1",
+      "x_mm": 41.19,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "J_UART1_SEL",
+      "x_mm": 102.93,
+      "y_mm": 136.98,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "L_FB1",
+      "x_mm": 15.38,
+      "y_mm": 21.23,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "LED_PWR_5V",
+      "x_mm": 34.45,
+      "y_mm": 34.37,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "LED_PWR_L",
+      "x_mm": 28.05,
+      "y_mm": 69.47,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "LED_PWR_R",
+      "x_mm": 40.72,
+      "y_mm": 69.47,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "R_LED_5V",
+      "x_mm": 34.34,
+      "y_mm": 22.09,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "R_LED_L",
+      "x_mm": 28.05,
+      "y_mm": 55.61,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "R_LED_R",
+      "x_mm": 40.72,
+      "y_mm": 55.61,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "R_OE",
+      "x_mm": 78.23,
+      "y_mm": 50.71,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "R_PU1",
+      "x_mm": 58.32,
+      "y_mm": 133.14,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "R_PU2",
+      "x_mm": 62.32,
+      "y_mm": 132.14,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "R_PU3",
+      "x_mm": 76.27,
+      "y_mm": 129.17,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "R_PU4",
+      "x_mm": 80.27,
+      "y_mm": 132.17,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "RN_PD1",
+      "x_mm": 71.42,
+      "y_mm": 36.48,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "RN_PD2",
+      "x_mm": 71.31,
+      "y_mm": 64.51,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "RN_PD3",
+      "x_mm": 99.01,
+      "y_mm": 40.27,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "RN_SERVO1",
+      "x_mm": 66.85,
+      "y_mm": 36.33,
+      "rot_deg": 270,
+      "side": "F"
+    },
+    {
+      "ref": "RN_SERVO2",
+      "x_mm": 49.18,
+      "y_mm": 55.28,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "RN_SERVO3",
+      "x_mm": 95.4,
+      "y_mm": 51.12,
+      "rot_deg": 0,
+      "side": "F"
+    },
+    {
+      "ref": "U_MCU",
+      "x_mm": 86.51,
+      "y_mm": 12.25,
+      "rot_deg": 90,
+      "side": "F",
+      "edge": true
+    },
+    {
+      "ref": "U1",
+      "x_mm": 57.9,
+      "y_mm": 32.76,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "U2",
+      "x_mm": 71.31,
+      "y_mm": 47.61,
+      "rot_deg": 90,
+      "side": "F"
+    },
+    {
+      "ref": "U3",
+      "x_mm": 96.21,
+      "y_mm": 33.53,
+      "rot_deg": 90,
+      "side": "F"
+    }
+  ],
+  "room": {}
+}

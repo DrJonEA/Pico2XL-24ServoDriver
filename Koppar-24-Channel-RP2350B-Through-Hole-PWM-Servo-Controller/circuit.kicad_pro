@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "filename": "circuit.kicad_pro",
+    "version": 3
+  },
+  "boards": [
+    {
+      "filename": "circuit.kicad_pcb"
+    }
+  ],
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_via_diameter": 0.3,
+        "min_through_hole_diameter": 0.15,
+        "min_via_annular_width": 0.075
+      },
+      "classes": [
+        {
+          "name": "Default",
+          "clearance": 0.15,
+          "track_width": 0.15,
+          "via_diameter": 0.45,
+          "via_drill": 0.2
+        }
+      ]
+    },
+    "layer_presets": [],
+    "viewports": []
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.15,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.15,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 2147483647,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "SERVO_PWR_10A",
+        "clearance": 0.15,
+        "track_width": 5,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.15,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 0,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "LOGIC_PWR_1A",
+        "clearance": 0.15,
+        "track_width": 0.3,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.15,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 1,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "GND_10A",
+        "clearance": 0.15,
+        "track_width": 5,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.15,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 2,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Power",
+        "clearance": 0.15,
+        "track_width": 0.4,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_via_gap": 0.15,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 3,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "6V_L"
+      },
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "*/6V_L"
+      },
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "6V_L_IN"
+      },
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "*/6V_L_IN"
+      },
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "6V_R"
+      },
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "*/6V_R"
+      },
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "6V_R_IN"
+      },
+      {
+        "netclass": "SERVO_PWR_10A",
+        "pattern": "*/6V_R_IN"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "3V3"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "*/3V3"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "5V"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "*/5V"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "5V_EXT_FILT"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "*/5V_EXT_FILT"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "5V_EXT_IN"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "*/5V_EXT_IN"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "*/VBUS"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "VSYS"
+      },
+      {
+        "netclass": "LOGIC_PWR_1A",
+        "pattern": "*/VSYS"
+      },
+      {
+        "netclass": "GND_10A",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "GND_10A",
+        "pattern": "*/GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "I2C0_PU_VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/I2C0_PU_VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "I2C1_PU_VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/I2C1_PU_VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "UART0_VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/UART0_VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "UART1_VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/UART1_VCC"
+      }
+    ]
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "drawing": {
+      "default_line_thickness": 0.15,
+      "default_text_size": 1.27,
+      "junction_size_choice": 3
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "top_level_sheets": [
+      {
+        "filename": "circuit.kicad_sch",
+        "name": "circuit"
+      }
+    ]
+  },
+  "text_variables": {}
+}

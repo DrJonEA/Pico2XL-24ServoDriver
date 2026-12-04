@@ -41,3 +41,7 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Keep the Koppar BOM and IPC-2581 export (overrides the rules above)
+!Koppar-24-Channel-RP2350B-Through-Hole-PWM-Servo-Controller/bom.csv
+!Koppar-24-Channel-RP2350B-Through-Hole-PWM-Servo-Controller/circuit-ipc2581.xml
